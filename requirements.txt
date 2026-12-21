@@ -1,2 +1,2 @@
 gradio>=4.44.1
-opendataloader-pdf[hybrid]>=2.6.0
+opendataloader-pdf[hybrid]>=2.7.0
